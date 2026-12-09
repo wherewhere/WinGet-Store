@@ -39,10 +39,14 @@ namespace WinGetStore.ViewModels.ManagerPages
 
                 WaitProgressText = _loader.GetString("GettingResults");
                 FindPackagesResult packagesResult = await TryFindPackageInCatalogAsync(packageCatalog, keyword);
-                if (packagesResult is null)
+                switch (packagesResult)
                 {
-                    SetError(_loader.GetString("GettingResultsFailedTitle"), _loader.GetString("GettingResultsFailedDescription"));
-                    return;
+                    case null:
+                        SetError(_loader.GetString("GettingResultsFailedTitle"), _loader.GetString("GettingResultsFailedDescription"));
+                        return;
+                    case { Matches.Count: <= 0, Status: not FindPackagesResultStatus.Ok }:
+                        SetError(_loader.GetString("GettingResultsFailedTitle"), $"{packagesResult.Status}: {packagesResult.ExtendedErrorCode}");
+                        return;
                 }
 
                 WaitProgressText = _loader.GetString("ProcessingResults");

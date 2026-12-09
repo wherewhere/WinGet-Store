@@ -25,13 +25,13 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CommunityToolkit.Labs.Notifications" Version="0.1.261027-build.2704" />
-    <PackageReference Include="CommunityToolkit.Labs.Uwp.Controls.MarkdownTextBlock" Version="0.1.261027-build.2704" />
-    <PackageReference Include="CommunityToolkit.Uwp.Converters" Version="8.3.260211-preview1" />
-    <PackageReference Include="CommunityToolkit.Uwp.Extensions" Version="8.3.260211-preview1" />
-    <PackageReference Include="CommunityToolkit.Uwp.Triggers" Version="8.3.260211-preview1" />
+    <PackageReference Include="CommunityToolkit.Labs.Notifications" Version="0.1.261207-build.2773" />
+    <PackageReference Include="CommunityToolkit.Labs.Uwp.Controls.MarkdownTextBlock" Version="0.1.261207-build.2773" />
+    <PackageReference Include="CommunityToolkit.Uwp.Converters" Version="8.3.261208" />
+    <PackageReference Include="CommunityToolkit.Uwp.Extensions" Version="8.3.261208" />
+    <PackageReference Include="CommunityToolkit.Uwp.Triggers" Version="8.3.261208" />
     <PackageReference Include="Karambolo.Extensions.Logging.File" Version="4.1.1" />
-    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
     <PackageReference Include="Microsoft.UI.Xaml" Version="2.8.7" />
     <PackageReference Include="Microsoft.WindowsPackageManager.ComInterop" Version="1.29.380" />
   </ItemGroup>

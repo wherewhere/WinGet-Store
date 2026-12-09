@@ -130,15 +130,15 @@
                                             <HyperlinkButton
                                                 Content="Microsoft Store"
                                                 NavigateUri="https://www.microsoft.com/store/productid/9NBLGGH4NNS1"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://www.microsoft.com/store/productid/9NBLGGH4NNS1" />
                                             <HyperlinkButton
                                                 Content="Github"
                                                 NavigateUri="https://github.com/microsoft/winget-cli/releases/latest"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://github.com/microsoft/winget-cli/releases/latest" />
                                             <HyperlinkButton
                                                 Content="Insider Program"
                                                 NavigateUri="http://aka.ms/winget-InsiderProgram"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="http://aka.ms/winget-InsiderProgram" />
                                         </StackPanel>
                                     </ScrollViewer>
                                 </controls:SettingsCard.Description>
@@ -265,7 +265,7 @@
                                             <HyperlinkButton
                                                 x:Uid="/SettingsPage/FeedbackLink"
                                                 NavigateUri="https://github.com/wherewhere/WinGet-Store/issues"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://github.com/wherewhere/WinGet-Store/issues" />
                                             <HyperlinkButton
                                                 x:Uid="/SettingsPage/LogFolderLink"
                                                 Click="HyperlinkButton_Click"
@@ -295,11 +295,11 @@
                                             <HyperlinkButton
                                                 x:Uid="/SettingsPage/TranslateLink"
                                                 NavigateUri="https://crowdin.com/project/winget-store"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://crowdin.com/project/winget-store" />
                                             <HyperlinkButton
                                                 x:Uid="/SettingsPage/ReleaseNotes"
                                                 NavigateUri="https://github.com/wherewhere/WinGet-Store/releases/latest"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://github.com/wherewhere/WinGet-Store/releases/latest" />
                                         </StackPanel>
                                     </ScrollViewer>
                                 </StackPanel>
@@ -362,7 +362,7 @@
                                     HorizontalAlignment="Right"
                                     Click="GotoUpdate_Click"
                                     Tag="{x:Bind Provider.GotoUpdateTag, Mode=OneWay}"
-                                    ToolTipService.ToolTip="{Binding Tag, RelativeSource={RelativeSource Mode=Self}}"
+                                    ToolTipService.ToolTip="{x:Bind Provider.GotoUpdateTag, Mode=OneWay}"
                                     Visibility="{x:Bind Provider.GotoUpdateVisibility, Mode=OneWay}" />
                             </muxc:InfoBar.ActionButton>
                         </muxc:InfoBar>
@@ -384,19 +384,19 @@
                                             <HyperlinkButton
                                                 Content="GitHub"
                                                 NavigateUri="https://github.com/wherewhere"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://github.com/wherewhere" />
                                             <HyperlinkButton
                                                 Content="Coolapk"
                                                 NavigateUri="http://www.coolapk.com/u/536381"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="http://www.coolapk.com/u/536381" />
                                             <HyperlinkButton
                                                 Content="Twitter"
                                                 NavigateUri="https://twitter.com/wherewhere7"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://twitter.com/wherewhere7" />
                                             <HyperlinkButton
                                                 Content="哔哩哔哩"
                                                 NavigateUri="https://space.bilibili.com/266112738"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://space.bilibili.com/266112738" />
                                         </StackPanel>
                                     </ScrollViewer>
                                 </StackPanel>
@@ -424,11 +424,11 @@
                                             <HyperlinkButton
                                                 Content="爱发电"
                                                 NavigateUri="https://ifdian.net/@wherewhere"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://ifdian.net/@wherewhere" />
                                             <HyperlinkButton
                                                 Content="Patreon"
                                                 NavigateUri="https://patreon.com/wherewhere"
-                                                ToolTipService.ToolTip="{Binding NavigateUri, RelativeSource={RelativeSource Mode=Self}}" />
+                                                ToolTipService.ToolTip="https://patreon.com/wherewhere" />
                                         </StackPanel>
                                     </ScrollViewer>
                                 </StackPanel>
