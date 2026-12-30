@@ -17,7 +17,6 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <AppxManifestName Condition="'$(AppxManifestName)' == ''">Package.appxmanifest</AppxManifestName>
     <DefineConstants Condition="'$(IsUpdateCIManifest)' == 'true'">$(DefineConstants);CANARY</DefineConstants>
     <MicrosoftManagementDeployment-FactoryLinkage>none</MicrosoftManagementDeployment-FactoryLinkage>
     <MicrosoftWindowsSDKBuildToolsPackageVersion>*</MicrosoftWindowsSDKBuildToolsPackageVersion>
@@ -25,8 +24,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CommunityToolkit.Labs.Notifications" Version="0.1.261207-build.2773" />
-    <PackageReference Include="CommunityToolkit.Labs.Uwp.Controls.MarkdownTextBlock" Version="0.1.261207-build.2773" />
+    <PackageReference Include="CommunityToolkit.Labs.Notifications" Version="0.1.261228-build.2812" />
+    <PackageReference Include="CommunityToolkit.Labs.Uwp.Controls.MarkdownTextBlock" Version="0.1.261228-build.2812" />
     <PackageReference Include="CommunityToolkit.Uwp.Converters" Version="8.3.261208" />
     <PackageReference Include="CommunityToolkit.Uwp.Extensions" Version="8.3.261208" />
     <PackageReference Include="CommunityToolkit.Uwp.Triggers" Version="8.3.261208" />
